@@ -80,15 +80,7 @@ Key Features & Decisions
 - Offline-first: Horoscope fetches cache on success, falls back to a friendly default when offline.
 - Accessibility & UX: Simple, responsive layout, clear CTA, and safe-area handling.
 
-Extending the App
------------------
 
-- Push Notifications: Add Expo Notifications or Notifee for “Remind me to journal”. Schedule a daily local notification and deep link to Journal.
-- Rich Editor: Swap `TextInput` for a markdown/RTF editor component, add media attachments.
-- Sync & Backup: Add optional cloud sync (e.g., Firebase/Realm/SQLite) with conflict resolution.
-- Analytics: Track engagement, sign selections, and save events.
-- Theming: Add dark mode and theming tokens; persist user preference.
-- Animations: Introduce subtle transitions using Reanimated and Moti.
 
 API Notes
 --------
@@ -104,16 +96,4 @@ Testing
 yarn test
 ```
 
-Recording & Submission
-----------------------
 
-- Record a short screen capture showing selecting a sign, viewing the horoscope, changing language, writing and saving a journal entry, and reopening the app to see persisted data.
-- Push to a public GitHub repo (exclude `node_modules`).
-
-Future Growth Ideas
--------------------
-
-- Multi-day journaling calendar with search and filters
-- Share/export journals (PDF, email)
-- Widgets and quick actions (iOS/Android)
-- AI summaries or mood analysis (on-device preferred)
