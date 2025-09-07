@@ -1,0 +1,30 @@
+{
+  "appTitle": "एस्ट्रो जर्नल",
+  "today": "आज",
+  "selectSign": "राशि चुनें",
+  "writeJournal": "जर्नल लिखें",
+  "horoscopeFor": "{{sign}} के लिए राशिफल",
+  "journalPlaceholder": "आज के लिए अपने विचार लिखें...",
+  "save": "सेव करें",
+  "previousEntries": "पिछली प्रविष्टियाँ",
+  "addJournal": "नया जर्नल",
+  "goToToday": "आज पर जाएँ",
+  "journalTitle": "पत्रिका",
+  "language": "भाषा",
+  "english": "अंग्रेज़ी",
+  "hindi": "हिंदी",
+  "zodiac": {
+    "aries": "मेष",
+    "taurus": "वृषभ",
+    "gemini": "मिथुन",
+    "cancer": "कर्क",
+    "leo": "सिंह",
+    "virgo": "कन्या",
+    "libra": "तुला",
+    "scorpio": "वृश्चिक",
+    "sagittarius": "धनु",
+    "capricorn": "मकर",
+    "aquarius": "कुंभ",
+    "pisces": "मीन"
+  }
+}
